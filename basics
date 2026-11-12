@@ -18,7 +18,8 @@ VALUES (2, 19, 'Robotics', 'Rahul');
 when you insert data, it is temporarily saved in your current session, but it is not permanently written to the database yet.
 To make your changes permanent, you must explicitly tell Oracle to save them:
 
-COMMIT;
+COMMIT; 
+To save the data
 
 To view the data you just stored, you use the SELECT statement. The asterisk (*) acts as a wildcard meaning "all columns."
 
