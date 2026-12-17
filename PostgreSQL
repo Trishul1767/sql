@@ -61,3 +61,5 @@ INSERT INTO cars (car_id, model, student_id) VALUES (103, 'Honda Civic', 8);
 
 DELETE FROM car
 WHERE name ILIKE 'slavia';
+
+UPDATE car SET hp=560 WHERE name='RS6';
