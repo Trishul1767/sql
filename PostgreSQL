@@ -63,3 +63,4 @@ DELETE FROM car
 WHERE name ILIKE 'slavia';
 
 UPDATE car SET hp=560 WHERE name='RS6';
+UPDATE car SET hp=560 WHERE id=2;
