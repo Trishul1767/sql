@@ -64,3 +64,6 @@ WHERE name ILIKE 'slavia';
 
 UPDATE car SET hp=560 WHERE name='RS6';
 UPDATE car SET hp=560 WHERE id=2;
+
+SELECT * FROM car
+WHERE price > 50 AND price < 150;
