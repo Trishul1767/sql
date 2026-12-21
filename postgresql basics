@@ -1,1 +1,44 @@
+Combining multiple conditions
+Now let's combine what we learned.
 
+Suppose you want:
+- Cars costing more than 50.
+- Their names must begin with R or L.
+You could write:
+SELECT * FROM car
+WHERE price > 50
+AND (
+    name ILIKE 'R%'
+    OR name ILIKE 'L%'
+);
+
+
+Why did we use parentheses?
+
+Because SQL has operator precedence.
+
+AND is evaluated before OR.
+
+For example:
+WHERE name = 'Lexus'
+OR name = 'RS6'
+AND price > 100;
+
+
+PostgreSQL interprets this as:
+WHERE name = 'Lexus'
+OR (
+    name = 'RS6'
+    AND price > 100
+);
+
+
+It does NOT interpret it as:
+WHERE (
+    name = 'Lexus'
+    OR name = 'RS6'
+)
+AND price > 100;
+
+
+These produce different results.
