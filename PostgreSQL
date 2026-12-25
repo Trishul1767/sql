@@ -68,6 +68,7 @@ UPDATE students SET cgpa=9.10 WHERE name = 'Mahir';
 
 SELECT name, age FROM students WHERE age < 19;
 SELECT * FROM car WHERE price > 50 AND price < 150;
+SELECT * FROM car WHERE price BETWEEN 50 AND 150;
 
 DELETE FROM car WHERE name ILIKE 'slavia';
 
